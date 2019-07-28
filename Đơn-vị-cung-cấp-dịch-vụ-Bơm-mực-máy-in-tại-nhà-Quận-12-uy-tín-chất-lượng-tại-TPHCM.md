@@ -1,5 +1,7 @@
 Mực in Tuấn Long đơn vị cung cấp dịch vụ [Bơm mực máy in tại nhà Quận 12](https://mucintuanlong.net/nap-muc-may-in-quan-12/) chúng tôi nhận thay mực in các dòng máy HP, Canon, Samsung, Brother, Panasonic, Xeror,...Có mặt trong vòng 20 -30 phút kể từ khi tiếp nhận dịch vụ từ khách hàng. Hã gọi cho chúng tôi để được hỗ trợ tốt nhất.
 
+--> Tham khảo thêm : Fanpage [https://www.facebook.com/mucintuanlong/posts/308064230146712](https://www.facebook.com/mucintuanlong/posts/308064230146712)
+
 ## Quý khách hoàn toàn yên tâm khi sử dụng dịch vụ nạp mực máy in giá rẻ tại Quận 12 của chúng tôi bởi:
 * Mực in luôn có nguồn gốc rõ ràng. Không làm cho chất lượng bản in bị lem hay ảnh hưởng đến chính thiết bị máy in của và công việc của bạn. Đặc biệt là không xảy ra hiện tượng không bị rò rỉ mực in ra bên ngoài. Đơn vị chúng tôi đảm bảo làm việc chuyên nghiệp, xử lý nhanh gọn và không làm phiền đến quý khách hàng.
 * Đội ngũ nhân viên, kỹ thuật viên chuyên nghiệp và được đào tạo bài bản, nhiệt tình trong công việc, chiệu áp lực cao.
